@@ -1,4 +1,11 @@
 📄 AI Resume Critiquer
+🌐 Live Demo
+
+Try the application here:
+
+🚀 AI Resume Critiquer – Live Application
+
+Experience AI-powered resume analysis, ATS scoring, skill gap detection, and downloadable PDF reports.
 
 AI-Powered Resume Analysis & ATS Optimization
 
